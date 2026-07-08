@@ -111,20 +111,28 @@ python scripts/generate_corpus.py
 
 ## Supported Languages
 
-The framework supports all 22 Scheduled Languages of India including:
+The framework supports all **22 Scheduled Languages of India**:
 
-- Hindi
-- Bengali
-- Gujarati
-- Kannada
-- Malayalam
-- Marathi
-- Punjabi
-- Tamil
-- Telugu
-- Urdu
+| Language | Language |
+|----------|----------|
+| Assamese | Manipuri (Meitei) |
+| Bengali | Marathi |
+| Bodo | Nepali |
+| Dogri | Odia |
+| Gujarati | Punjabi |
+| Hindi | Sanskrit |
+| Kannada | Santali |
+| Kashmiri | Sindhi |
+| Konkani | Tamil |
+| Maithili | Telugu |
+| Malayalam | Urdu |
 
-and 13 additional Indic languages.
+Each translation preserves:
+
+- Native writing script
+- Natural conversational style
+- Indian code-switching patterns
+- Telecom domain terminology
 
 ---
 
